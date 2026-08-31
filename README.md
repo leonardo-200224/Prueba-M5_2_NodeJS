@@ -8,7 +8,7 @@ correos electrónicos y hojas de cálculo.
 
 - **Nombre del Coder:** Leonardo Ayala
 - **Clan:** Ruta Avanzada Node.js - Jornada Noche
-- **Repositorio:** https://github.com/leonardo-200224/prueba-m5_2_nodejs
+- **Repositorio:** https://github.com/leonardo-200224/Prueba-M5_2_NodeJS
 
 ## Tecnologías utilizadas
 
