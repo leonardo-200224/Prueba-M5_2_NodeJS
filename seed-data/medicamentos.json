@@ -1,0 +1,17 @@
+[
+  {
+    "nombre": "Acetaminofén 500mg",
+    "descripcion": "Analgésico y antipirético",
+    "unidadMedida": "caja"
+  },
+  {
+    "nombre": "Amoxicilina 500mg",
+    "descripcion": "Antibiótico de amplio espectro",
+    "unidadMedida": "caja"
+  },
+  {
+    "nombre": "Suero Fisiológico 500ml",
+    "descripcion": "Solución para hidratación",
+    "unidadMedida": "bolsa"
+  }
+]

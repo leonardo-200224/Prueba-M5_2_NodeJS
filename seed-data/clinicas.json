@@ -1,0 +1,16 @@
+[
+  {
+    "nombre": "Clínica del Norte",
+    "nit": "900111222-1",
+    "direccion": "Calle 100 # 15-20, Bogotá",
+    "telefono": "6013001111",
+    "responsable": "María López"
+  },
+  {
+    "nombre": "Centro de Atención Sur",
+    "nit": "900333444-2",
+    "direccion": "Carrera 50 # 10-40, Medellín",
+    "telefono": "6043002222",
+    "responsable": "Carlos Ramírez"
+  }
+]

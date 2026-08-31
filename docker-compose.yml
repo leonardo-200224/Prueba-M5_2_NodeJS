@@ -1,0 +1,44 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    container_name: riwimedicare_api
+    ports:
+      - '3000:3000'
+    environment:
+      PORT: 3000
+      NODE_ENV: production
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: riwimedicare
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+      JWT_SECRET: cambia_este_secreto_por_uno_seguro
+      JWT_EXPIRES_IN: 8h
+    depends_on:
+      - postgres
+    networks:
+      - riwimedicare_network
+
+  postgres:
+    image: postgres:15-alpine
+    container_name: riwimedicare_postgres
+    restart: always
+    environment:
+      POSTGRES_DB: riwimedicare
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - '5432:5432'
+    volumes:
+      - riwimedicare_data:/var/lib/postgresql/data
+    networks:
+      - riwimedicare_network
+
+networks:
+  riwimedicare_network:
+    driver: bridge
+
+volumes:
+  riwimedicare_data:

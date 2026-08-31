@@ -1,0 +1,5 @@
+[
+  { "almacenId": 1, "medicamentoId": 1, "cantidadDisponible": 200 },
+  { "almacenId": 1, "medicamentoId": 2, "cantidadDisponible": 100 },
+  { "almacenId": 2, "medicamentoId": 3, "cantidadDisponible": 150 }
+]

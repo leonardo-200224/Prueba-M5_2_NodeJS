@@ -1,0 +1,14 @@
+[
+  {
+    "nombre": "Leonardo Ayala",
+    "email": "admin@riwimedicare.com",
+    "password": "Admin123*",
+    "rol": "ADMINISTRADOR"
+  },
+  {
+    "nombre": "Gestor de Prueba",
+    "email": "gestor@riwimedicare.com",
+    "password": "Gestor123*",
+    "rol": "GESTOR_SOLICITUDES"
+  }
+]
