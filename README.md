@@ -20,8 +20,6 @@ correos electrónicos y hojas de cálculo.
 - JSON Web Token (JWT) para autenticación
 - Multer (carga de archivos para los seeders vía HTTP)
 - Swagger (swagger-jsdoc + swagger-ui-express) para documentación
-- Jest para pruebas unitarias
-- Docker y Docker Compose
 
 ## Arquitectura del proyecto
 
@@ -148,35 +146,6 @@ Los valores válidos de `tipo` son: `usuarios`, `clinicas`, `almacenes`, `medica
   - `RECHAZADA`, `ENTREGADA`, `CANCELADA` son estados finales.
 - Los borrados (clínicas, almacenes, medicamentos, solicitudes) son lógicos: se marcan como
   inactivos (`activo: false`) o se cancelan, nunca se eliminan físicamente de la base de datos.
-
-## Pruebas unitarias
-
-```bash
-npm test -- --coverage
-```
-
-Se implementaron pruebas unitarias (mockeando los modelos de Sequelize, sin necesidad de una base
-de datos real) sobre la lógica crítica de:
-
-- Creación de solicitudes de abastecimiento (validación de cantidad, inventario y existencia de datos).
-- Cambio de estado de solicitudes (máquina de estados).
-- Registro e inicio de sesión de usuarios.
-- Registro de clínicas (validación de NIT duplicado).
-- Actualización de inventario por almacén.
-
-## Docker
-
-Para levantar la API junto con PostgreSQL usando Docker Compose:
-
-```bash
-docker compose up --build
-```
-
-Esto crea:
-
-- Un contenedor para la API (`riwimedicare_api`), construido desde el `Dockerfile`.
-- Un contenedor de PostgreSQL (`riwimedicare_postgres`) con un volumen persistente.
-- Una red interna que comunica ambos servicios.
 
 ## Backup de la base de datos
 
